@@ -12,7 +12,7 @@ The maximum number of prepared spells for casters with spell preparation can var
 - Druid
     - `max(@abilities.wis.mod + @classes.druid.levels, 1)`
 - Paladin
-    - `@abilities.cha.mod + floor(@classes.paladin.levels / 2)`
+    - `max(@abilities.cha.mod + floor(@classes.paladin.levels / 2), 1)`
 - Wizard
     - `max(@abilities.int.mod + @classes.wizard.levels, 1)`
 - ...
