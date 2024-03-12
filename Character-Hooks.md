@@ -11,7 +11,7 @@ Hooks.on("tidy5e-sheet.prepareResources", (tidyResources, actor) => {
   // If the custom resource entry is already on the actor, get it; else, create a new one
   const myCustomResource = getProperty(
     actor,
-    "my-module-id.my-custom-resource"
+    "flags.my-module-id.my-custom-resource"
   ) ?? {
     name: "my-custom-resource",
     label: "",
