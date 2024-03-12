@@ -13,17 +13,25 @@ Hooks.on("tidy5e-sheet.prepareResources", (tidyResources, actor) => {
     actor,
     "flags.my-module-id.my-custom-resource"
   ) ?? {
+    label: 'My Default Label',
+    value: null,
+    max: null,
+    sr: false,
+    lr: false
+  };
+
+ const resourceModel = {
     name: "my-custom-resource",
-    label: "",
+    label: myCustomResource.label,
     labelName: "flags.my-module-id.my-custom-resource.label",
     placeholder: "My Custom Resource",
-    value: null,
+    value: myCustomResource.value,
     valueName: "flags.my-module-id.my-custom-resource.value",
-    max: null,
+    max: myCustomResource.max,
     maxName: "flags.my-module-id.my-custom-resource.max",
-    sr: false,
+    sr: myCustomResource.sr,
     srName: "flags.my-module-id.my-custom-resource.sr",
-    lr: false,
+    lr: myCustomResource.lr,
     lrName: "flags.my-module-id.my-custom-resource.lr",
   };
 
