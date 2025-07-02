@@ -7,7 +7,7 @@ Welcome to the documentation hub for **Tidy 5e Sheets**! This wiki covers everyt
 
 ## Getting Started
 
-New to Tidy 5e Sheets? Start here to get up and running with the basics.
+New to Tidy 5e Sheets? Learn the basics with [Using Tidy5e](https://github.com/kgar/foundry-vtt-tidy-5e-sheets/wiki/Using-Tidy5e).
 
 ## Documentation Status
 
