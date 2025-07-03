@@ -59,8 +59,6 @@ This method is convenient because it sets the default for whatever type of docum
 
 ![Setting defaults through core settings](https://i.imgur.com/JT46hRM.gif)
 
----
-
 ## What Works Best?
 
 Foundry's Core Settings approach gives you the most granular control over exactly which sheets you want to use. The Tidy Settings menu is faster for bulk changes across multiple document types. The individual sheet method works well when you're already working with a specific type and want to set the default for just that category.
