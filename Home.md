@@ -1,3 +1,5 @@
+# Welcome to Tidy 5e Sheets
+
 Welcome to the documentation hub for **Tidy 5e Sheets**! This wiki covers everything from basic setup to advanced customization.
 
 > [!WARNING]
